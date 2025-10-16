@@ -45,7 +45,7 @@
 
 <!-- GitHub Activity Graph -->
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=abdirizak1222&custom_title=Mohamed's%20GitHub%20Activity&theme=dracula&bg_color=0D1117&hide_border=true&line=BD93F9&point=FFFFFF&area_color=BD93F9&area=true" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=abdirizak1222&custom_title=Abdirizak's%20GitHub%20Activity&theme=dracula&bg_color=0D1117&hide_border=true&line=BD93F9&point=FFFFFF&area_color=BD93F9&area=true" />
 </div>
 
 ---
